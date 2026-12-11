@@ -8,7 +8,7 @@
 I build production web applications and internal business tools that solve real operational problems in **accounting** and **education** — using TypeScript, React, Node.js, PostgreSQL, and third-party APIs (QuickBooks).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ykimcode/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[your-email@example.com])
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ykim.code@gmail.com)
 
 ---
 
@@ -64,9 +64,9 @@ Team capstone platform at Seneca College integrating student collaboration, acad
 
 - **Languages:** TypeScript, JavaScript, SQL, Python
 - **Frontend:** React, Next.js, Vite, Tailwind CSS
-- **Backend & APIs:** Node.js, Express.js, REST APIs, OAuth 2.0, QuickBooks API
-- **Database:** PostgreSQL, Drizzle ORM, Supabase, MySQL, MongoDB
-- **Cloud & DevOps:** AWS S3, Fly.io, Docker, GitHub Actions, Git
+- **Backend & APIs:** Node.js, Express.js, REST APIs, OAuth 2.0, QuickBooks Online API
+- **Database:** PostgreSQL, SQLite (better-sqlite3), Drizzle ORM, Supabase, MySQL, MongoDB
+- **Infrastructure & Security:** Docker Compose, AWS S3, Fly.io, Cloudflare Tunnel / Access, GitHub Actions, Git
 
 ---
 ## 🎓 Background & Outside of Code
